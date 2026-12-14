@@ -1,0 +1,28 @@
+Tanishka
+
+Temperature calculations
+- US1: Display all temperatures.
+- US2: Calculate average.
+- US3: Find highest temperature and all matching days.
+- US4: Find lowest temperature and all matching days.
+
+
+Carmen
+
+Temperature analysis
+- US5: Calculate median.
+- US7: Filter temperatures above a threshold.
+These are good opportunities to learn arrays, loops and conditions.
+make GitHub 
+
+Zozan
+
+Temperature operations
+- US6: Sort temperatures ascending and descending.
+- US8: Display a selected day and neighbouring temperatures.
+- US9: Find the most common temperature.
+
+Important: No Max(), Min() or LINQ
+Yes! We can implement everything ourselves using loops.
+
+The teacher prohibits using LINQ, including .Max() and .Min().
