@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\htmlp\\OneDrive - H\u00F6gskolan Dalarna\\University\\Programming\\Lab2\\GIK299_L2_Labbgrupp14\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{087F5037-553E-458B-8EF0-C24E25DE6E76}|GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj|c:\\users\\htmlp\\onedrive - h\u00F6gskolan dalarna\\university\\programming\\lab2\\gik299_l2_labbgrupp14\\gik299_l2_labbgrupp14\\temperatureanalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{087F5037-553E-458B-8EF0-C24E25DE6E76}|GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj|solutionrelative:gik299_l2_labbgrupp14\\temperatureanalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AA4EAE19-5619-2FDB-46B8-4815F988CEFB}|GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj|c:\\users\\htmlp\\onedrive - h\u00F6gskolan dalarna\\university\\programming\\lab2\\gik299_l2_labbgrupp14\\gik299_l2_labbgrupp14\\temperatureanalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA4EAE19-5619-2FDB-46B8-4815F988CEFB}|GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj|solutionrelative:gik299_l2_labbgrupp14\\temperatureanalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{087F5037-553E-458B-8EF0-C24E25DE6E76}|GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj|c:\\users\\htmlp\\onedrive - h\u00F6gskolan dalarna\\university\\programming\\lab2\\gik299_l2_labbgrupp14\\gik299_l2_labbgrupp14\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{087F5037-553E-458B-8EF0-C24E25DE6E76}|GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj|solutionrelative:gik299_l2_labbgrupp14\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AA4EAE19-5619-2FDB-46B8-4815F988CEFB}|GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj|c:\\users\\htmlp\\onedrive - h\u00F6gskolan dalarna\\university\\programming\\lab2\\gik299_l2_labbgrupp14\\gik299_l2_labbgrupp14\\work summary||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA4EAE19-5619-2FDB-46B8-4815F988CEFB}|GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj|solutionrelative:gik299_l2_labbgrupp14\\work summary||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA4EAE19-5619-2FDB-46B8-4815F988CEFB}|GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj|c:\\users\\htmlp\\onedrive - h\u00F6gskolan dalarna\\university\\programming\\lab2\\gik299_l2_labbgrupp14\\gik299_l2_labbgrupp14\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA4EAE19-5619-2FDB-46B8-4815F988CEFB}|GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj|solutionrelative:gik299_l2_labbgrupp14\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,8 +22,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Work Summary",
+              "DocumentMoniker": "C:\\Users\\htmlp\\OneDrive - H\u00F6gskolan Dalarna\\University\\Programming\\Lab2\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\Work Summary",
+              "RelativeDocumentMoniker": "GIK299_L2_Labbgrupp14\\Work Summary",
+              "ToolTip": "C:\\Users\\htmlp\\OneDrive - H\u00F6gskolan Dalarna\\University\\Programming\\Lab2\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\Work Summary",
+              "RelativeToolTip": "GIK299_L2_Labbgrupp14\\Work Summary",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-14T10:27:36.748Z",
+              "OwnerCaption": "%2"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -28,7 +45,7 @@
               "RelativeDocumentMoniker": "GIK299_L2_Labbgrupp14\\TemperatureAnalyzer.cs",
               "ToolTip": "C:\\Users\\htmlp\\OneDrive - H\u00F6gskolan Dalarna\\University\\Programming\\Lab2\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\TemperatureAnalyzer.cs",
               "RelativeToolTip": "GIK299_L2_Labbgrupp14\\TemperatureAnalyzer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA9AAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T10:10:48.348Z",
               "EditorCaption": "",
@@ -36,7 +53,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\htmlp\\OneDrive - H\u00F6gskolan Dalarna\\University\\Programming\\Lab2\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\Program.cs",
               "RelativeDocumentMoniker": "GIK299_L2_Labbgrupp14\\Program.cs",
@@ -45,7 +62,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T10:09:46.833Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {

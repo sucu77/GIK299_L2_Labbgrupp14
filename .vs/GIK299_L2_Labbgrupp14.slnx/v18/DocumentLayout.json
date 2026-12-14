@@ -22,8 +22,12 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
@@ -35,7 +39,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2026-12-14T10:27:36.748Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -46,7 +49,7 @@
               "RelativeDocumentMoniker": "GIK299_L2_Labbgrupp14\\TemperatureAnalyzer.cs",
               "ToolTip": "C:\\Users\\htmlp\\OneDrive - H\u00F6gskolan Dalarna\\University\\Programming\\Lab2\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\TemperatureAnalyzer.cs",
               "RelativeToolTip": "GIK299_L2_Labbgrupp14\\TemperatureAnalyzer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwB4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T10:10:48.348Z",
               "EditorCaption": "",
@@ -64,10 +67,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T10:09:46.833Z",
               "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             }
           ]
         }

@@ -14,5 +14,18 @@ namespace GIK299_L2_Labbgrupp14
         //private means that other classes can't change the array directly.
 
         //Generates random temoperature for each day in May. 
+        public void GenerateTemperature()
+        {
+            // Create a random number generator
+            Random random = new Random();
+
+            //Loops it through all 31 position in an array.
+            for (int i = 0; i < temperatures.Length; i++)
+            {
+                //Gaenerates a temeperature from -5 upto 30 degress.
+                temperatures[i] = random.Next(-5, 31);
+
+            }
+        }
     }
 }
