@@ -1,0 +1,67 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Security.Cryptography.X509Certificates;
+using System.Text;
+
+namespace GIK299_L2_Labbgrupp14
+{
+    internal class TemperatureAnalyzer
+    {
+        //Stores one temperature for each day in May. 
+        //Index 0 represents May 1, and index 30 thatr represents till May 31. 
+        private int[] temperatures = new int[31];
+        //int[] array of intergers. temperature = array name
+        //new int[31]: creates space for all 31 temperature
+        //private means that other classes can't change the array directly.
+
+        //Generates random temoperature for each day in May. 
+        public void GenerateTemperatures() //other class use this (method)
+        {
+            // Create a random number generator
+            Random random = new Random();
+
+            //Loops it through all 31 position in an array.
+            //for loop repeats it 31 times and stores it in current array position 
+            for (int i = 0; i < temperatures.Length; i++)
+            {
+                //Gaenerates a temeperature from -5 upto 30 degress.
+                temperatures[i] = random.Next(-5, 31); // generates a number from -5 to 30 and stops at 31.
+            }
+        }
+
+        //Displays the temperature for each day in May month.
+        public void DisplayTemperatures()
+        {
+            // Loop through all elements in the temperature array.
+            for (int i = 0; i < temperatures.Length; i++)
+            {
+                // Add 1 because array indexes start at 0.
+                int day = i + 1;
+
+                // Display the day and its temperature.
+                Console.WriteLine($"May {day}: {temperatures[i]}°C");
+            }
+        }
+
+        // Calculate and return the average temperature for May month.
+        public double CalculateAverage()
+        {
+            // Stores the total of all temperatures.
+            int sum = 0;
+
+            // Loop through all temperatures in the array.
+            for (int i = 0; i < temperatures.Length; i++)
+            {
+                // Add the current temperature to the total.
+                sum += temperatures[i];
+            }
+
+            // Divide the total by the number of days.
+            // Convert to double to get a decimal result.
+            double average = (double)sum / temperatures.Length;
+
+            // Return the calculated average.
+            return average;
+        }
+    }
+}
