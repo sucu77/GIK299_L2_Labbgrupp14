@@ -32,5 +32,19 @@
                 Console.WriteLine($"Inga dagar var varmare än {troskel}°C.");
             }
         }
+
+        // US5: Metod som beräknar och visar median-temperaturen för maj
+        public void BeraknaOchVisaMedian()
+        {
+            double[] kopia = new double[temperaturer.Length];
+            Array.Copy(temperaturer, kopia, temperaturer.Length);
+
+            Array.Sort(kopia);
+
+            int mittenIndex = kopia.Length / 2;
+            double median = kopia[mittenIndex];
+
+            Console.WriteLine($"Mediantemperaturen för maj är: {median} °C");
+        }
     }
 }
