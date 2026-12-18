@@ -26,3 +26,5 @@ Important: No Max(), Min() or LINQ
 Yes! We can implement everything ourselves using loops.
 
 The teacher prohibits using LINQ, including .Max() and .Min().
+
+this our work division
