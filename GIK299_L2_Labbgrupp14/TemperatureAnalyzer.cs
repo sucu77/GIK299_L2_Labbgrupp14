@@ -122,6 +122,8 @@ namespace GIK299_L2_Labbgrupp14
                     // Add 1 because array indexes start at 0.
                     Console.WriteLine($"May {i + 1}");
                 }
+
+
             }
         }
 
