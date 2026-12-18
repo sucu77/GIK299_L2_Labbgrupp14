@@ -7,6 +7,14 @@
       "RelativeMoniker": "D:0:0:{AA4EAE19-5619-2FDB-46B8-4815F988CEFB}|GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj|solutionrelative:gik299_l2_labbgrupp14\\temperatureanalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{AA4EAE19-5619-2FDB-46B8-4815F988CEFB}|GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj|c:\\users\\htmlp\\onedrive - h\u00F6gskolan dalarna\\university\\programming\\lab2\\gik299_l2_labbgrupp14\\gik299_l2_labbgrupp14\\temperaturanalyser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA4EAE19-5619-2FDB-46B8-4815F988CEFB}|GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj|solutionrelative:gik299_l2_labbgrupp14\\temperaturanalyser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA4EAE19-5619-2FDB-46B8-4815F988CEFB}|GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj|c:\\users\\htmlp\\onedrive - h\u00F6gskolan dalarna\\university\\programming\\lab2\\gik299_l2_labbgrupp14\\gik299_l2_labbgrupp14\\reflection.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{AA4EAE19-5619-2FDB-46B8-4815F988CEFB}|GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj|solutionrelative:gik299_l2_labbgrupp14\\reflection.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{AA4EAE19-5619-2FDB-46B8-4815F988CEFB}|GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj|c:\\users\\htmlp\\onedrive - h\u00F6gskolan dalarna\\university\\programming\\lab2\\gik299_l2_labbgrupp14\\gik299_l2_labbgrupp14\\work summary||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{AA4EAE19-5619-2FDB-46B8-4815F988CEFB}|GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj|solutionrelative:gik299_l2_labbgrupp14\\work summary||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
@@ -22,11 +30,43 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "TemperaturAnalyser.cs",
+              "DocumentMoniker": "C:\\Users\\htmlp\\OneDrive - H\u00F6gskolan Dalarna\\University\\Programming\\Lab2\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\TemperaturAnalyser.cs",
+              "RelativeDocumentMoniker": "GIK299_L2_Labbgrupp14\\TemperaturAnalyser.cs",
+              "ToolTip": "C:\\Users\\htmlp\\OneDrive - H\u00F6gskolan Dalarna\\University\\Programming\\Lab2\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\TemperaturAnalyser.cs",
+              "RelativeToolTip": "GIK299_L2_Labbgrupp14\\TemperaturAnalyser.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T09:27:23.991Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Reflection.md",
+              "DocumentMoniker": "C:\\Users\\htmlp\\OneDrive - H\u00F6gskolan Dalarna\\University\\Programming\\Lab2\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\Reflection.md",
+              "RelativeDocumentMoniker": "GIK299_L2_Labbgrupp14\\Reflection.md",
+              "ToolTip": "C:\\Users\\htmlp\\OneDrive - H\u00F6gskolan Dalarna\\University\\Programming\\Lab2\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\Reflection.md",
+              "RelativeToolTip": "GIK299_L2_Labbgrupp14\\Reflection.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-18T09:13:42.437Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Work Summary",
               "DocumentMoniker": "C:\\Users\\htmlp\\OneDrive - H\u00F6gskolan Dalarna\\University\\Programming\\Lab2\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\Work Summary",
               "RelativeDocumentMoniker": "GIK299_L2_Labbgrupp14\\Work Summary",
@@ -35,7 +75,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2026-12-14T10:27:36.748Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -46,7 +85,7 @@
               "RelativeDocumentMoniker": "GIK299_L2_Labbgrupp14\\TemperatureAnalyzer.cs",
               "ToolTip": "C:\\Users\\htmlp\\OneDrive - H\u00F6gskolan Dalarna\\University\\Programming\\Lab2\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\TemperatureAnalyzer.cs",
               "RelativeToolTip": "GIK299_L2_Labbgrupp14\\TemperatureAnalyzer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABNAAAAAAAAAA==",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAcwGwAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T10:10:48.348Z",
               "EditorCaption": "",
@@ -54,7 +93,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\htmlp\\OneDrive - H\u00F6gskolan Dalarna\\University\\Programming\\Lab2\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\Program.cs",
               "RelativeDocumentMoniker": "GIK299_L2_Labbgrupp14\\Program.cs",
@@ -64,10 +103,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T10:09:46.833Z",
               "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             }
           ]
         }
