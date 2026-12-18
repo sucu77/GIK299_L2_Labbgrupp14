@@ -47,8 +47,53 @@ namespace GIK299_L2_Labbgrupp14
             // 4. Anropar US5 (Beräkna och visa medianen)
             analyser.BeraknaOchVisaMedian();
 
+
+
+            // -----US6-----
+            // Sort temperatures from lowest to highest.
+            analyzer.SortTemperatures(true);
+
+            // Sort temperatures from highest to lowest.
+            analyzer.SortTemperatures(false);
+
+
+            // ----US8----: Display the temperature for a selected day and the days before and after it.
+            // Create a variable to store the day entered by the user.
+            int day;
+
+            // Keep asking the user until a valid day is entered.
+            while (true)
+            {
+                // Ask the user to enter a day between 1 and 31.
+                Console.Write("Enter a day between 1 and 31: ");
+
+                // Read the user's input as text.
+                string? input = Console.ReadLine();
+
+                // Try to convert the input into an integer and check that it is between 1 and 31.
+                if (int.TryParse(input, out day) && day >= 1 && day <= 31)
+                {
+                    // Exit the loop because the input is valid.
+                    break;
+                }
+
+                // Display an error message if the input is invalid.
+                Console.WriteLine("Invalid input. Please try again!");
+            }
+
+            // Call the method and send the selected day as an argument.
+            analyzer.ShowTemperaturesAroundDay(day);
+
+
+            // -----US9-----
+            // Find and display the most common temperature.
+            analyzer.FindMostCommonTemperature();
+
+
             // Keep the console window open.
             Console.ReadKey();
         }
     }
 }
+
+
