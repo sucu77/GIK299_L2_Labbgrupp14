@@ -51,9 +51,11 @@ namespace GIK299_L2_Labbgrupp14
 
             // -----US6-----
             // Sort temperatures from lowest to highest.
+            Console.WriteLine("\n=== Sort temperatures from lowest to highest ===");
             analyzer.SortTemperatures(true);
 
             // Sort temperatures from highest to lowest.
+            Console.WriteLine("\n=== Sort temperatures from highest to lowest ===");
             analyzer.SortTemperatures(false);
 
 

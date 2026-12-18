@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Min\\OneDrive\\Apps\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj",
+      "projectUniqueName": "C:\\Users\\Min\\OneDrive\\Apps\\L2 OOP VS Code\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj",
       "projectName": "GIK299_L2_Labbgrupp14",
-      "projectPath": "C:\\Users\\Min\\OneDrive\\Apps\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj",
+      "projectPath": "C:\\Users\\Min\\OneDrive\\Apps\\L2 OOP VS Code\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14.csproj",
       "packagesPath": "C:\\Users\\Min\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Min\\OneDrive\\Apps\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\obj\\",
+      "outputPath": "C:\\Users\\Min\\OneDrive\\Apps\\L2 OOP VS Code\\GIK299_L2_Labbgrupp14\\GIK299_L2_Labbgrupp14\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Min\\AppData\\Roaming\\NuGet\\NuGet.Config",
