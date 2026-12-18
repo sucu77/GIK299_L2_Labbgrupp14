@@ -161,7 +161,7 @@ namespace GIK299_L2_Labbgrupp14
                     }
 
                     // Check if the two temperatures need to change places.
-                    if (shouldSwap)
+                    if (Swap)
                     {
                         // Temporarily save the current temperature.
                         int temp = sortedTemperatures[i];
